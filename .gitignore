@@ -1,0 +1,50 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node modules & dependencies
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment variables & secrets
+.env
+.env.*
+.dev.vars
+.wrangler
+
+# Framework caches
+.next
+.open-next
+
+# Archives
+*.zip
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Standard exclusions
+Thumbs.db
+/data/
+*.py
+*.db
+*.sqlite
+*.sqlite3
+.chrome-test-profile/
+.kilo/
+.qodo/
+__pycache__/

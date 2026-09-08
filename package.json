@@ -1,0 +1,38 @@
+{
+  "name": "doctorserialrx",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A full-featured doctor chamber, patient appointment queue, and digital e-prescription management web software application. Designed and developed by Mehedi It Solution (https://mehediit.com | Hotline: 01788326333) with clean, lightweight code, mobile-first responsiveness, and white-label customization support. Engineered for fast performance, SEO readiness, and seamless compatibility across modern hosting environments (PHP 7.4 through PHP 8.5 for WordPress products).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && npx wrangler deploy",
+    "deploy:pages": "npm run build && npx wrangler pages deploy dist --project-name=doctorserialrx"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "hono": "^4.13.23",
+    "lucide-react": "^0.475.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^6.28.2",
+    "tailwind-merge": "^2.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "wrangler": "^4.169.0"
+  },
+  "author": "Mehedi It Solution",
+  "homepage": "https://mehediit.com"
+}

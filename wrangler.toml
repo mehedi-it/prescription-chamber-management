@@ -1,0 +1,14 @@
+name = "doctorserialrx"
+main = "server/worker.ts"
+compatibility_date = "2025-02-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "doctorserialrx-db"
+database_id = "2f0bf500-3e9a-4542-9906-8e4f07a71179"
