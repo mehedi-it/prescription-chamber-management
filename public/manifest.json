@@ -1,0 +1,16 @@
+{
+  "name": "Doctor Serial Rx",
+  "short_name": "DoctorSerialRx",
+  "description": "Doctor Serial Rx — Author: Mehedi IT Solution (mehediit.com | Hotline: 01788326333)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbfbfe",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
