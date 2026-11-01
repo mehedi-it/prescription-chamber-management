@@ -1,0 +1,200 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {"darkMode":"class","theme":{"extend":{"colors":{"secondary-container":"#d5e0f8","surface-variant":"#e0e3e5","on-surface-variant":"#3d4947","on-secondary-fixed":"#111c2d","on-tertiary":"#ffffff","on-primary":"#ffffff","inverse-surface":"#2d3133","surface-container-low":"#f2f4f6","on-error":"#ffffff","surface-dim":"#d8dadc","tertiary-fixed-dim":"#ffb59a","on-surface":"#191c1e","on-secondary-fixed-variant":"#3c475a","primary":"#00685f","surface-container":"#eceef0","surface-tint":"#006a61","surface-container-lowest":"#ffffff","on-secondary":"#ffffff","outline-variant":"#bcc9c6","on-background":"#191c1e","secondary":"#545f73","tertiary-container":"#b05e3d","on-tertiary-fixed":"#370e00","surface-container-highest":"#e0e3e5","on-primary-container":"#f4fffc","primary-fixed-dim":"#6bd8cb","outline":"#6d7a77","on-tertiary-container":"#fffbff","primary-fixed":"#89f5e7","surface-bright":"#f7f9fb","secondary-fixed":"#d8e3fb","on-secondary-container":"#586377","inverse-primary":"#6bd8cb","on-tertiary-fixed-variant":"#773215","tertiary":"#924628","primary-container":"#008378","background":"#f7f9fb","on-primary-fixed":"#00201d","secondary-fixed-dim":"#bcc7de","surface":"#f7f9fb","surface-container-high":"#e6e8ea","tertiary-fixed":"#ffdbce","on-primary-fixed-variant":"#005049","on-error-container":"#93000a","error-container":"#ffdad6","inverse-on-surface":"#eff1f3","error":"#ba1a1a"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xs":"0.25rem","gutter":"1.5rem","space-xl":"2.5rem","space-sm":"0.5rem","space-lg":"1.5rem","space-md":"1.0rem","margin":"2.0rem"},"fontFamily":{"headline-lg":["\"Inter, Noto Serif Bengali\""],"body-lg":["\"Inter, Hind Siliguri\""],"headline-md":["\"Inter, Noto Serif Bengali\""],"label-sm":["\"Inter, Hind Siliguri\""],"label-md":["\"Inter, Hind Siliguri\""],"body-md":["\"Inter, Hind Siliguri\""],"body-sm":["\"Inter, Hind Siliguri\""],"headline-sm":["\"Inter, Noto Serif Bengali\""]},"fontSize":{"headline-lg":["32px",{"lineHeight":"40px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["profile",{"lineHeight":"32px","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","fontWeight":"500"}],"label-md":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}]}}}};</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter,+Hind+Siliguri:wght@100..900&amp;family=Inter,+Noto+Serif+Bengali:wght@100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"></head><body class="bg-surface font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col pt-space-md pb-space-lg"><div class="px-gutter mb-space-lg flex items-center gap-space-sm"><img alt="MedRx BD Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC55MXFEJsrXov5Zhl2vXIlMhv-JFox2Q8zHENQfQvIVlJiOWb5-5qKW5D0nDhNQMeyB2qndBIStJHHGPEv0WIPk2fmJzDlh7YuTMF9LhdkKaUCyOZMSwwgMI2T-8mrkCfKUzw0SMdP-A2uv0Axo92GbPSJL3IKkHIlyD2HchiZdp8LrQFmzcytTjqZ-hQvD_PNM-VJX8FMiQVykhQCYIY3J9OVI-gqGd126fCaAp7t"><span class="text-headline-sm font-headline-sm text-primary">MedRx BD</span></div><nav class="flex-1 px-space-sm space-y-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-xl"><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="prescriptions" href="#"><span class="material-symbols-outlined mr-space-sm">maps_ugc</span>Prescriptions</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="patient-queue" href="#"><span class="material-symbols-outlined mr-space-sm">groups</span>Patient Queue</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="chamber-analytics" href="#"><span class="material-symbols-outlined mr-space-sm">analytics</span>Chamber Analytics</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="drug-database" href="#"><span class="material-symbols-outlined mr-space-sm">medication</span>Drug Database</a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-gutter"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container-high text-label-sm text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span><span class="material-symbols-outlined text-[16px]">database</span><span>25,400+ BD Drugs Synced</span></div><div class="relative"><select class="bg-surface-container-low border border-outline-variant text-label-md rounded-lg px-space-sm py-space-xs text-on-surface focus:outline-none"><option>Central Hospital Chamber</option><option>Popular Diagnostic Branch</option></select></div></div><div class="flex items-center gap-space-md"><button class="flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-secondary-fixed text-on-secondary-fixed text-label-sm font-medium"><span class="material-symbols-outlined text-[18px]">aspect_ratio</span><span>Pad Margin Mode</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-16 bg-surface min-h-screen px-gutter py-space-lg"><div class="flex flex-col w-full">
+<!-- Control Panel & Toolbar -->
+<div class="flex flex-wrap items-center justify-between gap-space-md mb-space-lg bg-surface-container-low p-space-md rounded-xl shadow-sm">
+<div class="flex flex-wrap items-center gap-space-lg">
+<!-- Sliders for Margins -->
+<div class="flex items-center gap-space-sm">
+<span class="text-label-sm text-on-surface-variant">Top Margin</span>
+<input class="w-24 accent-primary" id="marginTopRange" max="50" min="0" oninput="updateMargins()" type="range" value="15">
+<span class="text-label-sm text-on-surface font-bold" id="marginTopVal">15mm</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="text-label-sm text-on-surface-variant">Left Margin</span>
+<input class="w-24 accent-primary" id="marginLeftRange" max="50" min="0" oninput="updateMargins()" type="range" value="20">
+<span class="text-label-sm text-on-surface font-bold" id="marginLeftVal">20mm</span>
+</div>
+<!-- Toggle Switch for Pre-printed Pad -->
+<label class="flex items-center gap-space-sm cursor-pointer bg-surface px-space-md py-space-xs rounded-lg shadow-sm">
+<input class="sr-only peer" id="padToggle" onchange="togglePadMode()" type="checkbox">
+<div class="w-9 h-5 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary relative"></div>
+<span class="text-label-sm font-medium text-on-surface">Hide Header/Footer (Pre-Printed Pad)</span>
+</label>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface text-on-surface text-label-md font-medium hover:bg-surface-container-high transition-all" onclick="alert('Saving template settings...')">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Save Template</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface text-on-surface text-label-md font-medium hover:bg-surface-container-high transition-all" onclick="window.print()">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Download PDF</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-primary text-on-primary text-label-md font-medium hover:bg-primary-container transition-all shadow-md" onclick="window.print()">
+<span class="material-symbols-outlined text-[18px]">print</span>
+<span>Print A4 Rx</span>
+</button>
+</div>
+</div>
+<!-- Main Workspace: A4 Document Preview -->
+<div class="flex justify-center pb-space-xl">
+<div class="w-[794px] min-h-[1123px] bg-white shadow-xl rounded-xl flex flex-col justify-between transition-all duration-300 relative" id="a4PreviewCard" style="padding: 40px 48px;">
+<!-- Header Section -->
+<div class="flex justify-between items-start pb-space-md transition-opacity duration-300" id="rxHeader">
+<div class="flex flex-col"><div class="text-label-sm font-bold text-outline uppercase tracking-wider mb-1">Mehedi IT Solution | Medical ERP Suite — Hotline: 01788326333</div>
+<h1 class="text-headline-md text-primary font-headline-md tracking-tight">Prof. Dr. Ahmed Shariful Islam</h1>
+<p class="text-label-md text-on-surface-variant font-medium mt-1">MBBS, FCPS, FRCP (Edinburgh)</p>
+<p class="text-body-sm text-outline mt-0.5">BM&amp;DC Reg. No. #A-42109 | Senior Consultant &amp; Chief Physician</p>
+<p class="text-body-sm text-outline">Central Hospital Chamber, Suite 402, Green Road, Dhaka</p>
+</div>
+<div class="flex flex-col items-end">
+<div class="w-16 h-16 bg-surface-container-low rounded-lg flex items-center justify-center p-2 shadow-sm">
+<span class="material-symbols-outlined text-[40px] text-primary">qr_code_2</span>
+</div>
+<span class="text-[10px] text-outline mt-1 tracking-wider uppercase">Verify Rx</span>
+</div>
+</div>
+<!-- Divider line under header -->
+<div class="w-full h-[2px] bg-primary/20 my-space-sm" id="rxHeaderDivider"></div>
+<!-- Patient Info Bar -->
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-space-sm rounded-lg mb-space-md text-body-sm text-on-surface">
+<div class="flex gap-space-lg">
+<span><strong>Patient:</strong> Rafiqul Islam (34 Y / M)</span>
+<span><strong>ID:</strong> #MID-88392</span>
+</div>
+<div>
+<span><strong>Date:</strong> 24 Oct 2023</span>
+</div>
+</div>
+<!-- Two-Column Body -->
+<div class="flex flex-1 gap-space-lg">
+<!-- Left Clinical Column (35%) -->
+<div class="w-[35%] flex flex-col gap-space-md pr-space-md">
+<!-- Chief Complaints -->
+<div class="bg-surface-container-low/50 p-space-sm rounded-lg">
+<h3 class="text-label-md font-bold text-primary mb-space-xs">Chief Complaints</h3>
+<ul class="text-body-sm text-on-surface space-y-1">
+<li>• Fever (3 days, high grade)</li>
+<li>• Dry persistent cough</li>
+<li>• Mild throat irritation</li>
+</ul>
+</div>
+<!-- Vitals -->
+<div class="bg-surface-container-low/50 p-space-sm rounded-lg">
+<h3 class="text-label-md font-bold text-primary mb-space-xs">Vitals</h3>
+<div class="grid grid-cols-2 gap-2 text-body-sm text-on-surface">
+<div>BP: <strong>120/80</strong></div>
+<div>Pulse: <strong>78 bpm</strong></div>
+<div>Temp: <strong>98.6°F</strong></div>
+<div>Weight: <strong>68 kg</strong></div>
+</div>
+</div>
+<!-- Diagnosis -->
+<div class="bg-surface-container-low/50 p-space-sm rounded-lg">
+<h3 class="text-label-md font-bold text-primary mb-space-xs">Diagnosis</h3>
+<p class="text-body-sm text-on-surface">Acute Bronchitis (ICD-10: J20.9)</p>
+</div>
+<!-- Lab Investigations -->
+<div class="bg-surface-container-low/50 p-space-sm rounded-lg">
+<h3 class="text-label-md font-bold text-primary mb-space-xs">Investigations</h3>
+<ul class="text-body-sm text-on-surface space-y-1">
+<li>1. CBC with ESR</li>
+<li>2. Chest X-Ray PA View</li>
+<li>3. Sputum C/S</li>
+</ul>
+</div>
+</div>
+<!-- Vertical Divider -->
+<div class="w-[1px] bg-outline-variant/45"></div>
+<!-- Right Rx Column (65%) -->
+<div class="w-[65%] flex flex-col justify-between">
+<div>
+<div class="text-headline-lg font-headline-lg text-primary mb-space-md">Rx</div>
+<!-- Medications list -->
+<div class="space-y-space-md">
+<div class="p-space-sm bg-surface-container-lowest border border-outline-variant/30 rounded-lg">
+<div class="flex justify-between items-center">
+<span class="text-body-lg font-bold text-on-surface">1. Tablet Napa Extend 665mg</span>
+<span class="text-label-sm text-primary font-bold">7 days</span>
+</div>
+<p class="text-body-md text-on-surface-variant mt-1 font-medium">ডোজ: ১ + ০ + ১ (খাবার পরে)</p>
+<p class="text-body-sm text-outline mt-0.5">Paracetamol ER - Square Pharmaceuticals</p>
+</div>
+<div class="p-space-sm bg-surface-container-lowest border border-outline-variant/30 rounded-lg">
+<div class="flex justify-between items-center">
+<span class="text-body-lg font-bold text-on-surface">2. Capsule Seclo 20mg</span>
+<span class="text-label-sm text-primary font-bold">14 days</span>
+</div>
+<p class="text-body-md text-on-surface-variant mt-1 font-medium">ডোজ: ১ + ০ + ০ (খাবার ৩০ মিনিট পূর্বে)</p>
+<p class="text-body-sm text-outline mt-0.5">Omeprazole - Square Pharmaceuticals</p>
+</div>
+</div>
+</div>
+<!-- Advice Section (উপদেশ) -->
+<div class="mt-space-lg bg-surface-container-low/60 p-space-md rounded-lg">
+<h4 class="text-label-md font-bold text-primary mb-space-xs">উপদেশ (Advice):</h4>
+<ul class="text-body-sm text-on-surface space-y-1">
+<li class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary">check_box</span>
+<span>প্রচুর পরিমাণে তরল ও কুসুম গরম পানি পান করবেন।</span>
+</li>
+<li class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary">check_box</span>
+<span>ধূমপান ও ঠান্ডা পানি সম্পূর্ণ নিষেধ।</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Footer Section -->
+<div class="pt-space-lg transition-opacity duration-300" id="rxFooter">
+<div class="w-full h-[1px] bg-outline-variant/30 mb-space-md"></div>
+<div class="flex justify-between items-end">
+<div class="flex items-center gap-space-xs text-body-sm text-outline">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Digitally verified prescription via MedRx BD Cloud</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="font-headline-sm text-on-surface font-semibold italic">Dr. A. S. Islam</div>
+<div class="text-[10px] text-outline uppercase tracking-wider">Signature &amp; Seal</div>
+</div>
+</div>
+<div class="text-center text-[10px] text-outline mt-2">Powered by Mehedi IT Solution (Hotline: 01788326333)</div></div>
+</div>
+</div>
+<script>
+    function updateMargins() {
+      const topVal = document.getElementById('marginTopRange').value;
+      const leftVal = document.getElementById('marginLeftRange').value;
+      
+      document.getElementById('marginTopVal').innerText = topVal + 'mm';
+      document.getElementById('marginLeftVal').innerText = leftVal + 'mm';
+      
+      const card = document.getElementById('a4PreviewCard');
+      card.style.paddingTop = topVal + 'px';
+      card.style.paddingLeft = leftVal + 'px';
+    }
+
+    function togglePadMode() {
+      const isChecked = document.getElementById('padToggle').checked;
+      const header = document.getElementById('rxHeader');
+      const divider = document.getElementById('rxHeaderDivider');
+      const footer = document.getElementById('rxFooter');
+      
+      if (isChecked) {
+        header.style.opacity = '0.1';
+        divider.style.opacity = '0.1';
+        footer.style.opacity = '0.1';
+      } else {
+        header.style.opacity = '1';
+        divider.style.opacity = '1';
+        footer.style.opacity = '1';
+      }
+    }
+  </script>
+</div></main></div>
+
+</body></html>

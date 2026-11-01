@@ -1,0 +1,380 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {"darkMode":"class","theme":{"extend":{"colors":{"secondary-container":"#d5e0f8","surface-variant":"#e0e3e5","on-surface-variant":"#3d4947","on-secondary-fixed":"#111c2d","on-tertiary":"#ffffff","on-primary":"#ffffff","inverse-surface":"#2d3133","surface-container-low":"#f2f4f6","on-error":"#ffffff","surface-dim":"#d8dadc","tertiary-fixed-dim":"#ffb59a","on-surface":"#191c1e","on-secondary-fixed-variant":"#3c475a","primary":"#00685f","surface-container":"#eceef0","surface-tint":"#006a61","surface-container-lowest":"#ffffff","on-secondary":"#ffffff","outline-variant":"#bcc9c6","on-background":"#191c1e","secondary":"#545f73","tertiary-container":"#b05e3d","on-tertiary-fixed":"#370e00","surface-container-highest":"#e0e3e5","on-primary-container":"#f4fffc","primary-fixed-dim":"#6bd8cb","outline":"#6d7a77","on-tertiary-container":"#fffbff","primary-fixed":"#89f5e7","surface-bright":"#f7f9fb","secondary-fixed":"#d8e3fb","on-secondary-container":"#586377","inverse-primary":"#6bd8cb","on-tertiary-fixed-variant":"#773215","tertiary":"#924628","primary-container":"#008378","background":"#f7f9fb","on-primary-fixed":"#00201d","secondary-fixed-dim":"#bcc7de","surface":"#f7f9fb","surface-container-high":"#e6e8ea","tertiary-fixed":"#ffdbce","on-primary-fixed-variant":"#005049","on-error-container":"#93000a","error-container":"#ffdad6","inverse-on-surface":"#eff1f3","error":"#ba1a1a"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xs":"0.25rem","gutter":"1.5rem","space-xl":"2.5rem","space-sm":"0.5rem","space-lg":"1.5rem","space-md":"1.0rem","margin":"2.0rem"},"fontFamily":{"headline-lg":["\"Inter, Noto Serif Bengali\""],"body-lg":["\"Inter, Hind Siliguri\""],"headline-md":["\"Inter, Noto Serif Bengali\""],"label-sm":["\"Inter, Hind Siliguri\""],"label-md":["\"Inter, Hind Siliguri\""],"body-md":["\"Inter, Hind Siliguri\""],"body-sm":["\"Inter, Hind Siliguri\""],"headline-sm":["\"Inter, Noto Serif Bengali\""]},"fontSize":{"headline-lg":["32px",{"lineHeight":"40px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["profile",{"lineHeight":"32px","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","fontWeight":"500"}],"label-md":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}]}}}};</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter,+Hind+Siliguri:wght@100..900&amp;family=Inter,+Noto+Serif+Bengali:wght@100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"></head><body class="bg-surface font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col pt-space-md pb-space-lg"><div class="px-gutter mb-space-lg flex items-center gap-space-sm"><img alt="MedRx BD Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC55MXFEJsrXov5Zhl2vXIlMhv-JFox2Q8zHENQfQvIVlJiOWb5-5qKW5D0nDhNQMeyB2qndBIStJHHGPEv0WIPk2fmJzDlh7YuTMF9LhdkKaUCyOZMSwwgMI2T-8mrkCfKUzw0SMdP-A2uv0Axo92GbPSJL3IKkHIlyD2HchiZdp8LrQFmzcytTjqZ-hQvD_PNM-VJX8FMiQVykhQCYIY3J9OVI-gqGd126fCaAp7t"><span class="text-headline-sm font-headline-sm text-primary">MedRx BD</span></div><nav class="flex-1 px-space-sm space-y-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-xl"><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="prescriptions" href="#"><span class="material-symbols-outlined mr-space-sm">maps_ugc</span>Prescriptions</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="patient-queue" href="#"><span class="material-symbols-outlined mr-space-sm">groups</span>Patient Queue</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all pl-8" data-path="chamber-assistant-vitals" href="#"><span class="material-symbols-outlined mr-space-sm text-[18px]">assignment</span>Chamber Assistant Vitals</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="chamber-analytics" href="#"><span class="material-symbols-outlined mr-space-sm">analytics</span>Chamber Analytics</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="drug-database" href="#"><span class="material-symbols-outlined mr-space-sm">medication</span>Drug Database</a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-gutter"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container-high text-label-sm text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span><span class="material-symbols-outlined text-[16px]">database</span><span>25,400+ BD Drugs Synced</span></div><div class="relative"><select class="bg-surface-container-low border border-outline-variant text-label-md rounded-lg px-space-sm py-space-xs text-on-surface focus:outline-none"><option>Central Hospital Chamber</option><option>Popular Diagnostic Branch</option></select></div></div><div class="flex items-center gap-space-md"><button class="flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-secondary-fixed text-on-secondary-fixed text-label-sm font-medium"><span class="material-symbols-outlined text-[18px]">aspect_ratio</span><span>Pad Margin Mode</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div><div class="text-body-sm text-on-surface-variant font-medium">Mehedi IT Solution | Medical ERP Suite • Hotline: 01788326333</div></header><main class="relative pt-16 bg-surface min-h-screen px-gutter py-space-lg"><div class="flex flex-col w-full">
+<!-- Live Chamber Summary KPI Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md mb-space-xl">
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="text-label-md text-on-surface-variant font-medium">Total Booked</span>
+<span class="px-space-xs py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-sm">+6 today</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="text-headline-lg font-headline-lg text-on-surface">42</span>
+<span class="text-body-sm text-on-surface-variant">patients</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="text-label-md text-on-surface-variant font-medium">Waiting in Queue</span>
+<span class="px-space-xs py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-medium">Active</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="text-headline-lg font-headline-lg text-primary">11</span>
+<span class="text-body-sm text-on-surface-variant">in room / lobby</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="text-label-md text-on-surface-variant font-medium">Completed Consultations</span>
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container-high text-on-surface text-label-sm">18 done</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="text-headline-lg font-headline-lg text-on-surface">18</span>
+<span class="text-body-sm text-on-surface-variant">consulted</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="text-label-md text-on-surface-variant font-medium">Today's Chamber Cash</span>
+<span class="text-body-sm text-on-surface-variant">Cash 15k, bKash 6.4k</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="text-headline-lg font-headline-lg text-on-surface">৳21,400</span>
+<span class="text-body-sm text-primary font-medium">BDT</span>
+</div>
+</div>
+</div>
+<!-- Two-Column Main Workspace -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Left Column: Quick Walk-In & Phone Serial Booking Card (35% -> col-span-4 or 5) -->
+<div class="lg:col-span-4 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h2 class="text-headline-sm font-headline-sm text-on-surface flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary">person_add</span>
+          Quick Walk-In Booking
+        </h2>
+<span class="text-label-sm text-on-surface-variant">Offline Ready</span>
+</div>
+<form class="flex flex-col gap-space-md" id="bookingForm">
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-md font-medium text-on-surface">Patient Full Name</label>
+<input class="bg-surface-container-low border border-outline-variant text-body-md rounded-lg px-space-md py-space-sm text-on-surface focus:outline-none focus:border-primary" placeholder="e.g., Mohammad Rahim" required="" type="text">
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-md font-medium text-on-surface">Mobile Number (+880)</label>
+<div class="flex">
+<span class="bg-surface-container-high border border-r-0 border-outline-variant px-space-sm py-space-sm rounded-l-lg text-on-surface-variant text-body-md flex items-center">+880</span>
+<input class="w-full bg-surface-container-low border border-outline-variant text-body-md rounded-r-lg px-space-md py-space-sm text-on-surface focus:outline-none focus:border-primary" maxlength="10" placeholder="1712345678" required="" type="tel">
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-md font-medium text-on-surface">Age</label>
+<input class="bg-surface-container-low border border-outline-variant text-body-md rounded-lg px-space-md py-space-sm text-on-surface focus:outline-none focus:border-primary" placeholder="Years" required="" type="number">
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-md font-medium text-on-surface">Gender</label>
+<select class="bg-surface-container-low border border-outline-variant text-body-md rounded-lg px-space-md py-space-sm text-on-surface focus:outline-none focus:border-primary">
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-md font-medium text-on-surface">Visit Type</label>
+<select class="bg-surface-container-low border border-outline-variant text-body-md rounded-lg px-space-md py-space-sm text-on-surface focus:outline-none focus:border-primary" id="visitTypeSelect">
+<option value="800">New Consultation - ৳800</option>
+<option value="500">Follow-up - ৳500</option>
+<option value="0">Report Show - Free</option>
+</select>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-md font-medium text-on-surface">Payment Method</label>
+<div class="grid grid-cols-3 gap-space-xs">
+<button class="pay-btn py-space-sm px-space-xs rounded-lg border border-primary bg-primary text-on-primary text-label-md font-medium text-center transition-all" data-method="Cash" type="button">Cash</button>
+<button class="pay-btn py-space-sm px-space-xs rounded-lg border border-outline-variant bg-surface-container-low text-on-surface text-label-md font-medium text-center transition-all" data-method="bKash" type="button">bKash</button>
+<button class="pay-btn py-space-sm px-space-xs rounded-lg border border-outline-variant bg-surface-container-low text-on-surface text-label-md font-medium text-center transition-all" data-method="Nagad" type="button">Nagad</button>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs hidden" id="trxField">
+<label class="text-label-md font-medium text-on-surface">Transaction ID (TrxID)</label>
+<input class="bg-surface-container-low border border-outline-variant text-body-md rounded-lg px-space-md py-space-sm text-on-surface focus:outline-none focus:border-primary uppercase" placeholder="e.g. 9G87H76TR" type="text">
+</div>
+<button class="mt-space-sm bg-primary hover:bg-primary-container text-on-primary font-medium py-space-md px-space-lg rounded-xl flex items-center justify-center gap-space-xs transition-all shadow-sm" type="submit">
+<span class="material-symbols-outlined text-[18px]">confirmation_number</span>
+<span>Generate Serial Token</span>
+</button>
+</form>
+</div>
+<!-- Right Column: Interactive Live Serial Queue Table (65% -> col-span-8) -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="p-space-lg flex items-center justify-between border-b border-surface-container-high">
+<div>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Live Chamber Serial Queue</h2>
+<p class="text-body-sm text-on-surface-variant">Real-time sync active across assistant terminals</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="relative">
+<input class="bg-surface-container-low border border-outline-variant text-body-md rounded-lg pl-8 pr-space-md py-space-xs text-on-surface focus:outline-none" placeholder="Search serial or name..." type="text">
+<span class="material-symbols-outlined absolute left-2 top-2 text-[18px] text-on-surface-variant">search</span>
+</div>
+<button class="bg-surface-container-high text-on-surface px-space-md py-space-xs rounded-lg text-label-md font-medium flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px]">filter_list</span>
+<span>Filter</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant text-label-sm uppercase tracking-wider">
+<th class="py-space-md px-space-lg font-medium">Serial #</th>
+<th class="py-space-md px-space-lg font-medium">Patient Details</th>
+<th class="py-space-md px-space-lg font-medium">Status Badge</th>
+<th class="py-space-md px-space-lg font-medium">Fee</th>
+<th class="py-space-md px-space-lg font-medium text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high text-body-md text-on-surface">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-space-md px-space-lg font-headline-sm text-primary">#01</td>
+<td class="py-space-md px-space-lg">
+<div class="font-medium">Anisur Rahman</div>
+<div class="text-body-sm text-on-surface-variant">+880 1711-234567 • 42 yrs, M</div>
+</td>
+<td class="py-space-md px-space-lg">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-label-sm font-medium bg-secondary-fixed text-on-secondary-fixed">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span> Inside Cabin
+                </span>
+</td>
+<td class="py-space-md px-space-lg">
+<span class="text-label-sm px-2 py-0.5 rounded bg-primary-container text-on-primary-container font-medium">Paid ৳800</span>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-space-xs rounded-lg hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors" onclick="openVitalsModal('Anisur Rahman', '#01')" title="Enter Vitals">
+<span class="material-symbols-outlined text-[20px]">monitor_heart</span>
+</button>
+<a class="p-space-xs rounded-lg hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors" href="https://wa.me/8801711234567?text=%E0%A6%86%E0%A6%AA%E0%A6%A8%E0%A6%BE%E0%A6%B0%20%E0%A6%B8%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B2%20%E0%A6%A8%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0%20%2301%E3%80%82%20%E0%A6%9A%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A7%87%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%A4%20%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%A8%E3%80%82" target="_blank" title="WhatsApp Alert">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</a>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container-high hover:bg-primary hover:text-on-primary text-label-sm font-medium transition-all">Done</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-space-md px-space-lg font-headline-sm text-primary">#02</td>
+<td class="py-space-md px-space-lg">
+<div class="font-medium">Nazma Sultana</div>
+<div class="text-body-sm text-on-surface-variant">+880 1819-876543 • 29 yrs, F</div>
+</td>
+<td class="py-space-md px-space-lg">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-label-sm font-medium bg-surface-container-high text-on-surface">
+                  Vitals Taken / Ready
+                </span>
+</td>
+<td class="py-space-md px-space-lg">
+<span class="text-label-sm px-2 py-0.5 rounded bg-primary-container text-on-primary-container font-medium">Paid ৳800</span>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-space-xs rounded-lg hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors" onclick="openVitalsModal('Nazma Sultana', '#02')" title="Enter Vitals">
+<span class="material-symbols-outlined text-[20px]">monitor_heart</span>
+</button>
+<a class="p-space-xs rounded-lg hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors" href="https://wa.me/8801819876543?text=%E0%A6%86%E0%A6%AA%E0%A6%A8%E0%A6%BE%E0%A6%B0%20%E0%A6%B8%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B2%20%E0%A6%A8%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0%20%2302%E3%80%82%20%E0%A6%9A%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%BE%E0%A6%B0%E0%A7%87%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%A4%20%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%A8%E3%80%82" target="_blank" title="WhatsApp Alert">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</a>
+<button class="px-space-sm py-1 rounded-lg bg-primary text-on-primary text-label-sm font-medium transition-all">Send In</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-space-md px-space-lg font-headline-sm text-primary">#03</td>
+<td class="py-space-md px-space-lg">
+<div class="font-medium">Dr. Faruque Ahmed</div>
+<div class="text-body-sm text-on-surface-variant">+880 1552-334455 • 55 yrs, M</div>
+</td>
+<td class="py-space-md px-space-lg">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-label-sm font-medium bg-surface-container text-on-surface-variant">
+                  Booked
+                </span>
+</td>
+<td class="py-space-md px-space-lg">
+<span class="text-label-sm px-2 py-0.5 rounded bg-error-container text-on-error-container font-medium">Due ৳500</span>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-space-xs rounded-lg hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors" onclick="openVitalsModal('Dr. Faruque Ahmed', '#03')" title="Enter Vitals">
+<span class="material-symbols-outlined text-[20px]">monitor_heart</span>
+</button>
+<a class="p-space-xs rounded-lg hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors" href="https://wa.me/8801552334455?text=%E0%A6%86%E0%A6%AA%E0%A6%A8%E0%A6%BE%E0%A6%B0%20%E0%A6%B8%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B2%20%E0%A6%A8%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0%20%2303%E3%80%82%20%E0%A6%9A%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%BE%E0%A6%B0%E0%A7%87%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%A4%20%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%A8%E3%80%82" target="_blank" title="WhatsApp Alert">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</a>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container-high hover:bg-primary hover:text-on-primary text-label-sm font-medium transition-all">Vitals</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-space-md px-space-lg font-headline-sm text-primary">#04</td>
+<td class="py-space-md px-space-lg">
+<div class="font-medium">Tania Akter</div>
+<div class="text-body-sm text-on-surface-variant">+880 1912-998877 • 24 yrs, F</div>
+</td>
+<td class="py-space-md px-space-lg">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-label-sm font-medium bg-surface-container text-on-surface-variant">
+                  Booked
+                </span>
+</td>
+<td class="py-space-md px-space-lg">
+<span class="text-label-sm px-2 py-0.5 rounded bg-primary-container text-on-primary-container font-medium">Paid ৳800</span>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-space-xs rounded-lg hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors" onclick="openVitalsModal('Tania Akter', '#04')" title="Enter Vitals">
+<span class="material-symbols-outlined text-[20px]">monitor_heart</span>
+</button>
+<a class="p-space-xs rounded-lg hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors" href="https://wa.me/8801912998877?text=%E0%A6%86%E0%A6%AA%E0%A6%A8%E0%A6%BE%E0%A6%B0%20%E0%A6%B8%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B2%20%E0%A6%A8%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0%20%2304%E3%80%82%20%E0%A6%9A%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%BE%E0%A6%B0%E0%A7%87%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%A4%20%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%A8%E3%80%82" target="_blank" title="WhatsApp Alert">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</a>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container-high hover:bg-primary hover:text-on-primary text-label-sm font-medium transition-all">Vitals</button>
+</div>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-space-md px-space-lg font-headline-sm text-primary">#05</td>
+<td class="py-space-md px-space-lg">
+<div class="font-medium">Kamal Hossain</div>
+<div class="text-body-sm text-on-surface-variant">+880 1300-112233 • 60 yrs, M</div>
+</td>
+<td class="py-space-md px-space-lg">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-label-sm font-medium bg-surface-container text-on-surface-variant">
+                  Booked
+                </span>
+</td>
+<td class="py-space-md px-space-lg">
+<span class="text-label-sm px-2 py-0.5 rounded bg-primary-container text-on-primary-container font-medium">Paid Free</span>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-space-xs rounded-lg hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors" onclick="openVitalsModal('Kamal Hossain', '#05')" title="Enter Vitals">
+<span class="material-symbols-outlined text-[20px]">monitor_heart</span>
+</button>
+<a class="p-space-xs rounded-lg hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors" href="https://wa.me/8801300112233?text=%E0%A6%86%E0%A6%AA%E0%A6%A8%E0%A6%BE%E0%A6%B0%20%E0%A6%B8%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B2%20%E0%A6%A8%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0%20%2305%E3%80%82%20%E0%A6%9A%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%BE%E0%A6%B0%E0%A7%87%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%A4%20%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%A8%E3%80%82" target="_blank" title="WhatsApp Alert">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</a>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container-high hover:bg-primary hover:text-on-primary text-label-sm font-medium transition-all">Vitals</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-space-md bg-surface-container-low flex items-center justify-between text-body-sm text-on-surface-variant">
+<span>Showing 5 of 42 booked serials</span>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded bg-surface-container-high text-on-surface disabled:opacity-50" disabled="">Previous</button>
+<button class="px-space-sm py-1 rounded bg-primary text-on-primary">1</button>
+<button class="px-space-sm py-1 rounded bg-surface-container-high text-on-surface">2</button>
+<button class="px-space-sm py-1 rounded bg-surface-container-high text-on-surface">3</button>
+<button class="px-space-sm py-1 rounded bg-surface-container-high text-on-surface">Next</button>
+</div>
+<span class="text-on-surface-variant font-medium">Mehedi IT Solution | Hotline: 01788326333</span></div>
+</div>
+</div>
+<!-- Vitals Entry Modal (Hidden by default) -->
+<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-sm z-50 flex items-center justify-center hidden" id="vitalsModal">
+<div class="bg-surface-container-lowest w-full max-w-lg rounded-xl shadow-xl overflow-hidden flex flex-col m-space-md">
+<div class="p-space-lg bg-surface-container-low flex items-center justify-between border-b border-surface-container-high">
+<div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface" id="modalPatientTitle">Enter Vitals</h3>
+<p class="text-body-sm text-on-surface-variant" id="modalPatientSub">Serial #00 • Chamber Assistant Station</p>
+</div>
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-container-high text-on-surface-variant" onclick="closeVitalsModal()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-space-lg flex flex-col gap-space-md">
+<div class="grid grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-md font-medium text-on-surface">Blood Pressure (mmHg)</label>
+<input class="bg-surface-container-low border border-outline-variant text-body-md rounded-lg px-space-md py-space-sm text-on-surface focus:outline-none focus:border-primary" placeholder="120/80" type="text">
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-md font-medium text-on-surface">Pulse (bpm)</label>
+<input class="bg-surface-container-low border border-outline-variant text-body-md rounded-lg px-space-md py-space-sm text-on-surface focus:outline-none focus:border-primary" placeholder="72" type="number">
+</div>
+</div>
+<div class="grid grid-cols-3 gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-md font-medium text-on-surface">Temp (°F)</label>
+<input class="bg-surface-container-low border border-outline-variant text-body-md rounded-lg px-space-md py-space-sm text-on-surface focus:outline-none focus:border-primary" placeholder="98.6" type="text">
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-md font-medium text-on-surface">Weight (kg)</label>
+<input class="bg-surface-container-low border border-outline-variant text-body-md rounded-lg px-space-md py-space-sm text-on-surface focus:outline-none focus:border-primary" placeholder="70" type="text">
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-md font-medium text-on-surface">SpO2 (%)</label>
+<input class="bg-surface-container-low border border-outline-variant text-body-md rounded-lg px-space-md py-space-sm text-on-surface focus:outline-none focus:border-primary" placeholder="98" type="number">
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-md font-medium text-on-surface">Assistant Notes / Chief Complaints</label>
+<textarea class="bg-surface-container-low border border-outline-variant text-body-md rounded-lg px-space-md py-space-sm text-on-surface focus:outline-none focus:border-primary" placeholder="Brief symptoms or remarks..." rows="2"></textarea>
+</div>
+</div>
+<div class="p-space-lg bg-surface-container-low flex items-center justify-end gap-space-sm">
+<button class="px-space-md py-space-sm rounded-xl border border-outline-variant text-on-surface text-label-md font-medium" onclick="closeVitalsModal()">Cancel</button>
+<button class="px-space-lg py-space-sm rounded-xl bg-primary text-on-primary text-label-md font-medium shadow-sm" onclick="saveVitals()">Save &amp; Mark Ready</button>
+</div>
+</div>
+</div>
+<script>
+    // Payment method selector interaction
+    const payBtns = document.querySelectorAll('.pay-btn');
+    const trxField = document.getElementById('trxField');
+    
+    payBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        payBtns.forEach(b => {
+          b.classList.remove('bg-primary', 'text-on-primary', 'border-primary');
+          b.classList.add('bg-surface-container-low', 'text-on-surface', 'border-outline-variant');
+        });
+        btn.classList.remove('bg-surface-container-low', 'text-on-surface', 'border-outline-variant');
+        btn.classList.add('bg-primary', 'text-on-primary', 'border-primary');
+        
+        const method = btn.getAttribute('data-method');
+        if (method === 'bKash' || method === 'Nagad') {
+          trxField.classList.remove('hidden');
+        } else {
+          trxField.classList.add('hidden');
+        }
+      });
+    });
+
+    // Vitals modal controller
+    function openVitalsModal(name, serial) {
+      document.getElementById('modalPatientTitle').innerText = 'Vitals: ' + name;
+      document.getElementById('modalPatientSub').innerText = 'Serial ' + serial + ' • Chamber Assistant Station';
+      document.getElementById('vitalsModal').classList.remove('hidden');
+    }
+
+    function closeVitalsModal() {
+      document.getElementById('vitalsModal').classList.add('hidden');
+    }
+
+    function saveVitals() {
+      alert('Vitals saved successfully! Patient status updated to Ready.');
+      closeVitalsModal();
+    }
+  </script>
+</div></main></div>
+
+</body></html>

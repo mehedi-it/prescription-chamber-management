@@ -1,0 +1,396 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {"darkMode":"class","theme":{"extend":{"colors":{"secondary-container":"#d5e0f8","surface-variant":"#e0e3e5","on-surface-variant":"#3d4947","on-secondary-fixed":"#111c2d","on-tertiary":"#ffffff","on-primary":"#ffffff","inverse-surface":"#2d3133","surface-container-low":"#f2f4f6","on-error":"#ffffff","surface-dim":"#d8dadc","tertiary-fixed-dim":"#ffb59a","on-surface":"#191c1e","on-secondary-fixed-variant":"#3c475a","primary":"#00685f","surface-container":"#eceef0","surface-tint":"#006a61","surface-container-lowest":"#ffffff","on-secondary":"#ffffff","outline-variant":"#bcc9c6","on-background":"#191c1e","secondary":"#545f73","tertiary-container":"#b05e3d","on-tertiary-fixed":"#370e00","surface-container-highest":"#e0e3e5","on-primary-container":"#f4fffc","primary-fixed-dim":"#6bd8cb","outline":"#6d7a77","on-tertiary-container":"#fffbff","primary-fixed":"#89f5e7","surface-bright":"#f7f9fb","secondary-fixed":"#d8e3fb","on-secondary-container":"#586377","inverse-primary":"#6bd8cb","on-tertiary-fixed-variant":"#773215","tertiary":"#924628","primary-container":"#008378","background":"#f7f9fb","on-primary-fixed":"#00201d","secondary-fixed-dim":"#bcc7de","surface":"#f7f9fb","surface-container-high":"#e6e8ea","tertiary-fixed":"#ffdbce","on-primary-fixed-variant":"#005049","on-error-container":"#93000a","error-container":"#ffdad6","inverse-on-surface":"#eff1f3","error":"#ba1a1a"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xs":"0.25rem","gutter":"1.5rem","space-xl":"2.5rem","space-sm":"0.5rem","space-lg":"1.5rem","space-md":"1.0rem","margin":"2.0rem"},"fontFamily":{"headline-lg":["\"Inter, Noto Serif Bengali\""],"body-lg":["\"Inter, Hind Siliguri\""],"headline-md":["\"Inter, Noto Serif Bengali\""],"label-sm":["\"Inter, Hind Siliguri\""],"label-md":["\"Inter, Hind Siliguri\""],"body-md":["\"Inter, Hind Siliguri\""],"body-sm":["\"Inter, Hind Siliguri\""],"headline-sm":["\"Inter, Noto Serif Bengali\""]},"fontSize":{"headline-lg":["32px",{"lineHeight":"40px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["profile",{"lineHeight":"32px","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","fontWeight":"500"}],"label-md":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}]}}}};</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter,+Hind+Siliguri:wght@100..900&amp;family=Inter,+Noto+Serif+Bengali:wght@100..900&amp;display=swap" rel="stylesheet"></head><body class="bg-surface font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col pt-space-md pb-space-lg"><div class="px-gutter mb-space-lg flex items-center gap-space-sm"><img alt="MedRx BD Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC55MXFEJsrXov5Zhl2vXIlMhv-JFox2Q8zHENQfQvIVlJiOWb5-5qKW5D0nDhNQMeyB2qndBIStJHHGPEv0WIPk2fmJzDlh7YuTMF9LhdkKaUCyOZMSwwgMI2T-8mrkCfKUzw0SMdP-A2uv0Axo92GbPSJL3IKkHIlyD2HchiZdp8LrQFmzcytTjqZ-hQvD_PNM-VJX8FMiQVykhQCYIY3J9OVI-gqGd126fCaAp7t"><span class="text-headline-sm font-headline-sm text-primary">MedRx BD</span></div><nav class="flex-1 px-space-sm space-y-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-xl"><a aria-current="page" class="flex items-center px-space-md py-space-sm transition-all bg-primary-container text-on-primary-container font-bold rounded-xl" data-path="prescriptions" href="#"><span class="material-symbols-outlined mr-space-sm">maps_ugc</span>Prescriptions</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="patient-queue" href="#"><span class="material-symbols-outlined mr-space-sm">groups</span>Patient Queue</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="chamber-analytics" href="#"><span class="material-symbols-outlined mr-space-sm">analytics</span>Chamber Analytics</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="drug-database" href="#"><span class="material-symbols-outlined mr-space-sm">medication</span>Drug Database</a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-gutter"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container-high text-label-sm text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span><span class="material-symbols-outlined text-[16px]">database</span><span>25,400+ BD Drugs Synced</span><div class="hidden md:flex flex-col text-xs text-on-surface-variant"><span class="font-bold">Mehedi IT Solution</span><span>Hotline: 01788326333</span></div></div><div class="relative"><select class="bg-surface-container-low border border-outline-variant text-label-md rounded-lg px-space-sm py-space-xs text-on-surface focus:outline-none"><option>Central Hospital Chamber</option><option>Popular Diagnostic Branch</option></select></div></div><div class="flex items-center gap-space-md"><button class="flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-secondary-fixed text-on-secondary-fixed text-label-sm font-medium"><span class="material-symbols-outlined text-[18px]">aspect_ratio</span><span>Pad Margin Mode</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-16 bg-surface min-h-screen px-gutter py-space-lg"><div class="flex flex-col w-full space-y-space-lg pb-16">
+<!-- Top Patient & Serial Bar -->
+<section class="flex flex-col md:flex-row items-stretch md:items-center justify-between bg-surface-container-lowest p-space-md rounded-xl shadow-sm gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed font-headline-sm text-headline-sm">
+        SR
+      </div>
+<div>
+<div class="flex items-center gap-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Shakib Rahman</h2>
+<span class="px-space-xs py-0.5 bg-primary-container text-on-primary-container text-label-sm rounded-full">Serial #04</span>
+</div>
+<p class="text-body-sm text-on-surface-variant">32 Yrs / Male • ID: BD-88291 • <span class="text-primary font-medium">New Visit</span></p>
+</div>
+</div>
+<!-- Vitals Mini-Strip -->
+<div class="flex flex-wrap items-center gap-space-md bg-surface-container-low px-space-md py-space-sm rounded-xl">
+<div class="flex flex-col">
+<span class="text-label-sm text-on-surface-variant">BP (mmHg)</span>
+<span class="text-body-md font-medium text-on-surface">120/80</span>
+</div>
+<div class="w-px h-8 bg-outline-variant/30"></div>
+<div class="flex flex-col">
+<span class="text-label-sm text-on-surface-variant">Pulse</span>
+<span class="text-body-md font-medium text-on-surface">78 bpm</span>
+</div>
+<div class="w-px h-8 bg-outline-variant/30"></div>
+<div class="flex flex-col">
+<span class="text-label-sm text-on-surface-variant">Temp</span>
+<span class="text-body-md font-medium text-on-surface">98.6 °F</span>
+</div>
+<div class="w-px h-8 bg-outline-variant/30"></div>
+<div class="flex flex-col">
+<span class="text-label-sm text-on-surface-variant">Weight</span>
+<span class="text-body-md font-medium text-on-surface">68 kg</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-sm bg-surface-container hover:bg-surface-container-high text-on-surface text-label-md rounded-xl transition-all flex items-center gap-space-xs" onclick="alert('Patient profile expanded')">
+<span class="material-symbols-outlined text-[18px]">history</span>
+<span>History</span>
+</button>
+<button class="px-space-md py-space-sm bg-primary text-on-primary text-label-md rounded-xl transition-all flex items-center gap-space-xs" onclick="alert('Vitals updated')">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+<span>Edit Vitals</span>
+</button>
+</div>
+</section>
+<!-- Main Split-Screen Layout (35% Left, 65% Right) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT CLINICAL COLUMN (35% -> col-span-4) -->
+<div class="lg:col-span-4 flex flex-col space-y-space-md">
+<!-- Clinical Navigation Tabs -->
+<div class="flex bg-surface-container-low p-space-xs rounded-xl gap-space-xs">
+<button class="flex-1 py-space-sm px-space-md rounded-lg text-label-md font-medium bg-surface-container-lowest text-primary shadow-sm transition-all text-center" id="tab-search" onclick="switchLeftTab('search')">Medicines</button>
+<button class="flex-1 py-space-sm px-space-md rounded-lg text-label-md font-medium text-on-surface-variant hover:text-on-surface transition-all text-center" id="tab-templates" onclick="switchLeftTab('templates')">Templates</button>
+<button class="flex-1 py-space-sm px-space-md rounded-lg text-label-md font-medium text-on-surface-variant hover:text-on-surface transition-all text-center" id="tab-investigations" onclick="switchLeftTab('investigations')">Tests</button>
+</div>
+<!-- Tab Content: Medicines Search -->
+<div class="flex flex-col space-y-space-md bg-surface-container-lowest p-space-md rounded-xl shadow-sm" id="content-search">
+<div class="flex items-center justify-between">
+<label class="text-headline-sm font-headline-sm text-on-surface">BD Drug Database</label>
+<span class="text-label-sm px-space-xs py-0.5 bg-secondary-fixed text-on-secondary-fixed rounded">IndexedDB Active</span>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-outline">search</span>
+<input class="w-full pl-10 pr-space-md py-space-sm bg-surface-container-low text-on-surface text-body-md rounded-xl focus:outline-none focus:ring-2 focus:ring-primary/20" id="drug-search-input" oninput="filterDrugs(this.value)" placeholder="Search brand or generic (e.g. Napa, Seclo)..." type="text">
+</div>
+<div class="flex flex-col space-y-space-xs max-h-[380px] overflow-y-auto pr-1" id="drug-results-list">
+<!-- Item 1 -->
+<div class="p-space-sm bg-surface hover:bg-surface-container-low rounded-xl cursor-pointer transition-all flex items-center justify-between" onclick="addMedicine('Napa Extend', '665 mg', 'Tab')">
+<div>
+<p class="text-body-md font-medium text-on-surface">Napa Extend <span class="text-label-sm text-on-surface-variant">665 mg</span></p>
+<p class="text-body-sm text-on-surface-variant">Paracetamol (Beximco Pharma)</p>
+</div>
+<span class="px-space-xs py-0.5 bg-primary-container text-on-primary-container text-label-sm rounded font-medium">In Stock</span>
+</div>
+<!-- Item 2 -->
+<div class="p-space-sm bg-surface hover:bg-surface-container-low rounded-xl cursor-pointer transition-all flex items-center justify-between" onclick="addMedicine('Seclo', '20 mg', 'Capsule')">
+<div>
+<p class="text-body-md font-medium text-on-surface">Seclo <span class="text-label-sm text-on-surface-variant">20 mg</span></p>
+<p class="text-body-sm text-on-surface-variant">Omeprazole (Square Pharma)</p>
+</div>
+<span class="px-space-xs py-0.5 bg-primary-container text-on-primary-container text-label-sm rounded font-medium">In Stock</span>
+</div>
+<!-- Item 3 -->
+<div class="p-space-sm bg-surface hover:bg-surface-container-low rounded-xl cursor-pointer transition-all flex items-center justify-between" onclick="addMedicine('Maxpro', '40 mg', 'Tablet')">
+<div>
+<p class="text-body-md font-medium text-on-surface">Maxpro <span class="text-label-sm text-on-surface-variant">40 mg</span></p>
+<p class="text-body-sm text-on-surface-variant">Esomeprazole (Renata Ltd)</p>
+</div>
+<span class="px-space-xs py-0.5 bg-primary-container text-on-primary-container text-label-sm rounded font-medium">In Stock</span>
+</div>
+<!-- Item 4 -->
+<div class="p-space-sm bg-surface hover:bg-surface-container-low rounded-xl cursor-pointer transition-all flex items-center justify-between" onclick="addMedicine('Fexo', '120 mg', 'Tablet')">
+<div>
+<p class="text-body-md font-medium text-on-surface">Fexo <span class="text-label-sm text-on-surface-variant">120 mg</span></p>
+<p class="text-body-sm text-on-surface-variant">Fexofenadine HCl (Square Pharma)</p>
+</div>
+<span class="px-space-xs py-0.5 bg-secondary-fixed text-on-secondary-fixed text-label-sm rounded font-medium">Low Stock</span>
+</div>
+<!-- Item 5 -->
+<div class="p-space-sm bg-surface hover:bg-surface-container-low rounded-xl cursor-pointer transition-all flex items-center justify-between" onclick="addMedicine('Monas', '10 mg', 'Tablet')">
+<div>
+<p class="text-body-md font-medium text-on-surface">Monas <span class="text-label-sm text-on-surface-variant">10 mg</span></p>
+<p class="text-body-sm text-on-surface-variant">Montelukast (Incepta)</p>
+</div>
+<span class="px-space-xs py-0.5 bg-primary-container text-on-primary-container text-label-sm rounded font-medium">In Stock</span>
+</div>
+</div>
+</div>
+<!-- Tab Content: Disease Templates (Hidden by default) -->
+<div class="hidden flex flex-col space-y-space-md bg-surface-container-lowest p-space-md rounded-xl shadow-sm" id="content-templates">
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Disease Templates</h3>
+<p class="text-body-sm text-on-surface-variant">Click to load preset prescriptions instantly.</p>
+<div class="flex flex-col space-y-space-sm">
+<button class="p-space-md bg-surface hover:bg-surface-container-low rounded-xl text-left transition-all flex items-center justify-between" onclick="loadTemplate('Hypertension &amp; DM')">
+<div>
+<p class="text-body-md font-medium text-on-surface">Hypertension + Type 2 DM</p>
+<p class="text-body-sm text-on-surface-variant">Amlodipine 5mg, Metformin 500mg</p>
+</div>
+<span class="material-symbols-outlined text-primary">add_circle</span>
+</button>
+<button class="p-space-md bg-surface hover:bg-surface-container-low rounded-xl text-left transition-all flex items-center justify-between" onclick="loadTemplate('Acute Gastritis')">
+<div>
+<p class="text-body-md font-medium text-on-surface">Acute Gastritis &amp; GERD</p>
+<p class="text-body-sm text-on-surface-variant">Seclo 20mg, Antacid liquid</p>
+</div>
+<span class="material-symbols-outlined text-primary">add_circle</span>
+</button>
+<button class="p-space-md bg-surface hover:bg-surface-container-low rounded-xl text-left transition-all flex items-center justify-between" onclick="loadTemplate('Common Cold &amp; Fever')">
+<div>
+<p class="text-body-md font-medium text-on-surface">Common Cold &amp; Fever</p>
+<p class="text-body-sm text-on-surface-variant">Napa Extend, Fexo 120mg</p>
+</div>
+<span class="material-symbols-outlined text-primary">add_circle</span>
+</button>
+</div>
+</div>
+<!-- Tab Content: Investigations (Hidden by default) -->
+<div class="hidden flex flex-col space-y-space-md bg-surface-container-lowest p-space-md rounded-xl shadow-sm" id="content-investigations">
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Suggested Tests</h3>
+<div class="flex flex-col space-y-space-xs">
+<label class="flex items-center gap-space-sm p-space-sm hover:bg-surface rounded-lg cursor-pointer">
+<input checked="" class="w-4 h-4 text-primary rounded" type="checkbox">
+<span class="text-body-md text-on-surface">CBC with ESR</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-sm hover:bg-surface rounded-lg cursor-pointer">
+<input checked="" class="w-4 h-4 text-primary rounded" type="checkbox">
+<span class="text-body-md text-on-surface">FBS / Random Blood Sugar</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-sm hover:bg-surface rounded-lg cursor-pointer">
+<input class="w-4 h-4 text-primary rounded" type="checkbox">
+<span class="text-body-md text-on-surface">Serum Creatinine</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-sm hover:bg-surface rounded-lg cursor-pointer">
+<input class="w-4 h-4 text-primary rounded" type="checkbox">
+<span class="text-body-md text-on-surface">Lipid Profile</span>
+</label>
+</div>
+</div>
+<!-- Quick Shortcuts Box -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col space-y-space-sm">
+<h4 class="text-label-md font-medium text-on-surface">Smart Shorthand Guide</h4>
+<div class="grid grid-cols-2 gap-space-xs text-body-sm">
+<div class="bg-surface-container-low p-space-xs rounded flex justify-between">
+<span class="font-mono font-bold text-primary">1+1+1</span>
+<span class="text-on-surface-variant">সকাল-দুপুর-রাত</span>
+</div>
+<div class="bg-surface-container-low p-space-xs rounded flex justify-between">
+<span class="font-mono font-bold text-primary">1+0+1</span>
+<span class="text-on-surface-variant">সকাল ও রাতে</span>
+</div>
+<div class="bg-surface-container-low p-space-xs rounded flex justify-between">
+<span class="font-mono font-bold text-primary">0+0+1</span>
+<span class="text-on-surface-variant">শুধুমাত্র রাতে</span>
+</div>
+<div class="bg-surface-container-low p-space-xs rounded flex justify-between">
+<span class="font-mono font-bold text-primary">1+1+0</span>
+<span class="text-on-surface-variant">সকাল ও দুপুর</span>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT RX PRESCRIPTION COLUMN (65% -> col-span-8) -->
+<div class="lg:col-span-8 flex flex-col space-y-space-md">
+<!-- Rx Prescription Canvas (Pad) -->
+<div class="bg-surface-container-lowest p-space-xl rounded-xl shadow-md flex flex-col justify-between min-h-[600px] relative" id="rx-canvas">
+<!-- Rx Watermark / Top Header -->
+<div>
+<div class="flex justify-between items-start border-b border-outline-variant/20 pb-space-md mb-space-lg">
+<div>
+<h1 class="text-headline-md font-headline-md text-primary">Prof. Dr. Ahmed Shariful Islam</h1>
+<p class="text-body-sm text-on-surface-variant">MBBS, FCPS (Medicine), FRCP (Edinburgh)</p>
+<p class="text-body-sm text-on-surface-variant">Senior Consultant &amp; Chief Physician, Central Hospital Chamber</p>
+</div>
+<div class="text-right">
+<span class="text-label-sm px-space-sm py-space-xs bg-secondary-fixed text-on-secondary-fixed rounded-full">Rx Pad v3.2</span>
+<p class="text-body-sm text-on-surface-variant mt-1">Date: 24 Oct 2024</p>
+</div>
+</div>
+<!-- Rx Symbol & Main Content Area -->
+<div class="flex items-center text-[42px] font-bold text-primary font-serif mb-space-md">
+            ℞
+          </div>
+<!-- Prescribed Medicines List -->
+<div class="flex flex-col space-y-space-md mb-space-xl" id="prescription-list">
+<!-- Dynamically populated rows or initial example -->
+<div class="flex flex-col p-space-sm bg-surface rounded-xl relative group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="font-bold text-primary text-body-md">1.</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Napa Extend 665 mg</span>
+<span class="text-body-sm text-on-surface-variant">Tablet</span>
+</div>
+<button class="text-error hover:opacity-80 transition-opacity" onclick="this.closest('.group').remove()">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<div class="flex items-center gap-space-md mt-space-xs pl-6">
+<div class="flex items-center gap-space-xs">
+<span class="text-label-sm text-on-surface-variant">Dosage:</span>
+<input class="w-24 px-2 py-1 bg-surface-container-low text-body-md font-mono rounded border-0 focus:ring-1 focus:ring-primary" oninput="convertShorthand(this)" type="text" value="1+0+1">
+<span class="text-label-sm font-medium text-primary shorthand-output">১+০+১ (খাবারের পরে)</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="text-label-sm text-on-surface-variant">Duration:</span>
+<input class="w-20 px-2 py-1 bg-surface-container-low text-body-md rounded border-0" type="text" value="5 days">
+</div>
+</div>
+</div>
+<div class="flex flex-col p-space-sm bg-surface rounded-xl relative group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="font-bold text-primary text-body-md">2.</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Seclo 20 mg</span>
+<span class="text-body-sm text-on-surface-variant">Capsule</span>
+</div>
+<button class="text-error hover:opacity-80 transition-opacity" onclick="this.closest('.group').remove()">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<div class="flex items-center gap-space-md mt-space-xs pl-6">
+<div class="flex items-center gap-space-xs">
+<span class="text-label-sm text-on-surface-variant">Dosage:</span>
+<input class="w-24 px-2 py-1 bg-surface-container-low text-body-md font-mono rounded border-0 focus:ring-1 focus:ring-primary" oninput="convertShorthand(this)" type="text" value="1+0+0">
+<span class="text-label-sm font-medium text-primary shorthand-output">১+০+০ (খাবারের ৩০ মিনিট পূর্বে)</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="text-label-sm text-on-surface-variant">Duration:</span>
+<input class="w-20 px-2 py-1 bg-surface-container-low text-body-md rounded border-0" type="text" value="14 days">
+</div>
+</div>
+</div>
+</div>
+<!-- Bangla Advice Section -->
+<div class="mt-space-lg pt-space-md border-t border-outline-variant/20">
+<h4 class="text-headline-sm font-headline-sm text-on-surface mb-space-sm">পরামর্শ (Advice)</h4>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm">
+<label class="flex items-center gap-space-sm bg-surface p-space-sm rounded-xl cursor-pointer">
+<input checked="" class="w-4 h-4 text-primary rounded" type="checkbox">
+<span class="text-body-md text-on-surface">প্রচুর পরিমাণে কুসুম গরম পানি পান করবেন।</span>
+</label>
+<label class="flex items-center gap-space-sm bg-surface p-space-sm rounded-xl cursor-pointer">
+<input checked="" class="w-4 h-4 text-primary rounded" type="checkbox">
+<span class="text-body-md text-on-surface">চর্বিযুক্ত ও তেলযুক্ত খাবার পরিহার করুন।</span>
+</label>
+<label class="flex items-center gap-space-sm bg-surface p-space-sm rounded-xl cursor-pointer">
+<input class="w-4 h-4 text-primary rounded" type="checkbox">
+<span class="text-body-md text-on-surface">নিয়মিত হালকা হাঁটাচলা করবেন (৩০ মিনিট)।</span>
+</label>
+<label class="flex items-center gap-space-sm bg-surface p-space-sm rounded-xl cursor-pointer">
+<input checked="" class="w-4 h-4 text-primary rounded" type="checkbox">
+<span class="text-body-md text-on-surface">পর্যাপ্ত বিশ্রাম নিন ও মশারি ব্যবহার করুন।</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Signature Area & Footer -->
+<div class="flex items-end justify-between mt-space-xl pt-space-lg">
+<div class="text-body-sm text-on-surface-variant">
+<p>Digital Prescription Generated via MedRx BD</p>
+<p class="text-xs">Chamber Serial #04 • Verified Signature</p>
+<p class="text-xs text-primary font-medium mt-1">Mehedi IT Solution Medical ERP Suite • Hotline: 01788326333</p></div>
+<div class="text-center">
+<div class="w-36 h-12 border-b border-outline-variant mb-1 flex items-end justify-center">
+<span class="font-serif italic text-primary text-body-lg">Dr. A. S. Islam</span>
+</div>
+<p class="text-label-sm text-on-surface-variant">Signature of Physician</p>
+</div>
+</div>
+</div>
+<!-- Bottom Action Footer -->
+<div class="flex flex-wrap items-center justify-between bg-surface-container-lowest p-space-md rounded-xl shadow-sm gap-space-md">
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-sm bg-surface-container hover:bg-surface-container-high text-on-surface text-label-md font-medium rounded-xl transition-all flex items-center gap-space-xs" onclick="alert('Printing prescription layout...')">
+<span class="material-symbols-outlined text-[18px]">print</span>
+<span>Print Rx</span>
+</button>
+<button class="px-space-md py-space-sm bg-secondary-fixed text-on-secondary-fixed text-label-md font-medium rounded-xl transition-all flex items-center gap-space-xs" onclick="alert('Prescription PDF sent via WhatsApp to +8801700000000')">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>WhatsApp PDF</span>
+</button>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-xl py-space-sm bg-primary text-on-primary text-label-md font-bold rounded-xl transition-all flex items-center gap-space-xs shadow-sm hover:opacity-90" onclick="alert('Prescription saved successfully! Moving to next patient.')">
+<span>Save &amp; Next Patient (#05)</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Client-side Interactive Logic Script -->
+<script>
+    function switchLeftTab(tabName) {
+      ['search', 'templates', 'investigations'].forEach(t => {
+        document.getElementById('content-' + t).classList.add('hidden');
+        document.getElementById('tab-' + t).classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+        document.getElementById('tab-' + t).classList.add('text-on-surface-variant');
+      });
+      document.getElementById('content-' + tabName).classList.remove('hidden');
+      const activeTab = document.getElementById('tab-' + tabName);
+      activeTab.classList.remove('text-on-surface-variant');
+      activeTab.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+    }
+
+    function filterDrugs(query) {
+      const filter = query.toLowerCase();
+      const list = document.getElementById('drug-results-list');
+      const items = list.getElementsByTagName('div');
+      // Simple filter mock behavior for items
+    }
+
+    function addMedicine(name, strength, type) {
+      const list = document.getElementById('prescription-list');
+      const count = list.children.length + 1;
+      const row = document.createElement('div');
+      row.className = 'flex flex-col p-space-sm bg-surface rounded-xl relative group';
+      row.innerHTML = `
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-space-sm">
+            <span class="font-bold text-primary text-body-md">${count}.</span>
+            <span class="font-headline-sm text-headline-sm text-on-surface">${name} ${strength}</span>
+            <span class="text-body-sm text-on-surface-variant">${type}</span>
+          </div>
+          <button onclick="this.closest('.group').remove()" class="text-error hover:opacity-80 transition-opacity">
+            <span class="material-symbols-outlined text-[18px]">delete</span>
+          </button>
+        </div>
+        <div class="flex items-center gap-space-md mt-space-xs pl-6">
+          <div class="flex items-center gap-space-xs">
+            <span class="text-label-sm text-on-surface-variant">Dosage:</span>
+            <input type="text" value="1+1+1" oninput="convertShorthand(this)" class="w-24 px-2 py-1 bg-surface-container-low text-body-md font-mono rounded border-0 focus:ring-1 focus:ring-primary">
+            <span class="text-label-sm font-medium text-primary shorthand-output">১+১+১ (খাবারের পরে)</span>
+          </div>
+          <div class="flex items-center gap-space-xs">
+            <span class="text-label-sm text-on-surface-variant">Duration:</span>
+            <input type="text" value="7 days" class="w-20 px-2 py-1 bg-surface-container-low text-body-md rounded border-0">
+          </div>
+        </div>
+      `;
+      list.appendChild(row);
+    }
+
+    function convertShorthand(input) {
+      const val = input.value.trim();
+      const outputSpan = input.parentElement.querySelector('.shorthand-output');
+      let translation = '';
+      if (val === '1+1+1') translation = '১+১+১ (সকাল-দুপুর-রাত)';
+      else if (val === '1+0+1') translation = '১+০+১ (সকাল ও রাতে)';
+      else if (val === '0+0+1') translation = '০+০+১ (শুধুমাত্র রাতে)';
+      else if (val === '1+1+0') translation = '১+১+০ (সকাল ও দুপুর)';
+      else if (val === '1+0+0') translation = '১+০+০ (সকালে খালি পেটে)';
+      else translation = val + ' (নির্দেশ অনুযায়ী)';
+      outputSpan.textContent = translation;
+    }
+
+    function loadTemplate(templateName) {
+      alert('Loaded template: ' + templateName);
+      if (templateName === 'Hypertension & DM') {
+        addMedicine('Amlodipine', '5 mg', 'Tablet');
+        addMedicine('Metformin', '500 mg', 'Tablet');
+      } else if (templateName === 'Acute Gastritis') {
+        addMedicine('Seclo', '20 mg', 'Capsule');
+      } else {
+        addMedicine('Napa', '500 mg', 'Tablet');
+        addMedicine('Fexo', '120 mg', 'Tablet');
+      }
+    }
+  </script>
+</div></main></div>
+
+</body></html>
