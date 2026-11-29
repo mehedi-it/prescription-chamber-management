@@ -906,6 +906,65 @@ app.delete('/api/advice-templates/:id', async (c) => {
   }
 });
 
+// POST /api/sync - Single-transaction batched outbox sync for D1 free-tier efficiency
+app.post('/api/sync', async (c) => {
+  const db = c.env.DB;
+  try {
+    const body = (await c.req.json().catch(() => ({}))) as {
+      items?: Array<{ id: string; table: string; op: 'upsert' | 'delete'; recordId: string; payload: string }>;
+    };
+    const items = Array.isArray(body.items) ? body.items : [];
+    if (items.length === 0) {
+      return c.json({ ok: true, processed: 0 });
+    }
+
+    const statements: D1PreparedStatement[] = [];
+    for (const item of items) {
+      let data: Record<string, unknown> = {};
+      try {
+        data = item.payload ? (JSON.parse(item.payload) as Record<string, unknown>) : {};
+      } catch {
+        continue;
+      }
+
+      if (item.table === 'patients') {
+        if (item.op === 'delete') {
+          statements.push(db.prepare('DELETE FROM patients WHERE id = ?').bind(item.recordId));
+        } else {
+          statements.push(
+            db
+              .prepare(
+                `INSERT INTO patients (id, full_name, phone, age, gender, updated_at)
+                 VALUES (?, ?, ?, ?, ?, datetime('now'))
+                 ON CONFLICT(id) DO UPDATE SET
+                   full_name = excluded.full_name,
+                   phone = excluded.phone,
+                   age = excluded.age,
+                   gender = excluded.gender,
+                   updated_at = datetime('now')`
+              )
+              .bind(
+                String(data.id ?? item.recordId),
+                String(data.full_name ?? ''),
+                String(data.phone ?? ''),
+                Number(data.age ?? 0),
+                String(data.gender ?? 'Male')
+              )
+          );
+        }
+      }
+    }
+
+    if (statements.length > 0) {
+      await db.batch(statements);
+    }
+
+    return c.json({ ok: true, processed: items.length, batchedStatements: statements.length });
+  } catch (err: any) {
+    return c.json({ ok: false, error: err.message }, 500);
+  }
+});
+
 // Fallback: Serve static SPA frontend assets from ./dist via env.ASSETS
 app.all('*', async (c) => {
   if (c.env?.ASSETS) {

@@ -2,6 +2,9 @@ import React, { useState, useRef, useEffect } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth, UserRole } from '../utils/auth';
 import { getDrugCount } from '../utils/medicineDb';
+import { usePwaInstall } from '../hooks/usePwaInstall';
+import { useSyncStatus } from '../hooks/useSyncStatus';
+import { exportFullBackupJson, restoreFullBackupJson } from '../lib/syncEngine';
 
 interface NavbarProps {
   onToggleSidebar?: () => void;
@@ -16,6 +19,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onToggleSidebar, drugCount }) =>
   const [roleDropdownOpen, setRoleDropdownOpen] = useState(false);
   const [activeDrugCount, setActiveDrugCount] = useState<number>(drugCount || 28540);
   const dropdownRef = useRef<HTMLDivElement>(null);
+  const { canInstall, promptInstall } = usePwaInstall();
+  const { status: syncStatus, pendingCount, syncNow } = useSyncStatus();
 
   useEffect(() => {
     getDrugCount().then((cnt) => {
@@ -110,8 +115,88 @@ export const Navbar: React.FC<NavbarProps> = ({ onToggleSidebar, drugCount }) =>
         </div>
       </div>
 
-      {/* Right side: Technical Partner Attribution, Pad Margin Mode, Live TV, Role Switcher / User Profile */}
+      {/* Right side: Install App, Sync Status, Technical Partner Attribution, Pad Margin Mode, Live TV, Role Switcher */}
       <div className="flex items-center gap-2 sm:gap-3">
+        {canInstall && (
+          <button
+            type="button"
+            onClick={() => void promptInstall()}
+            className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-[#F5F3FF] text-[#7C3AED] border border-[#EDE9FE] text-xs font-bold hover:bg-[#EDE9FE] transition-colors cursor-pointer"
+            title="Install Doctor Serial Rx as an offline app"
+          >
+            <span className="material-symbols-outlined text-[16px]">download</span>
+            <span className="hidden sm:inline">Install App</span>
+          </button>
+        )}
+
+        <button
+          type="button"
+          onClick={() => void syncNow()}
+          title="Click to sync pending offline changes now"
+          className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-full border text-xs font-semibold transition-colors cursor-pointer ${
+            syncStatus === 'offline'
+              ? 'bg-amber-50 border-amber-300 text-amber-800'
+              : syncStatus === 'syncing'
+              ? 'bg-[#F5F3FF] border-[#EDE9FE] text-[#7C3AED]'
+              : 'bg-emerald-50 border-emerald-200 text-emerald-700'
+          }`}
+        >
+          <span
+            className={`w-2 h-2 rounded-full ${
+              syncStatus === 'offline'
+                ? 'bg-amber-500'
+                : syncStatus === 'syncing'
+                ? 'bg-[#7C3AED] animate-pulse'
+                : 'bg-emerald-500'
+            }`}
+          />
+          <span className="hidden md:inline">
+            {syncStatus === 'offline'
+              ? `Offline Mode (${pendingCount} Pending)`
+              : syncStatus === 'syncing'
+              ? 'Syncing...'
+              : `Online & Synced${pendingCount > 0 ? ` (${pendingCount})` : ''}`}
+          </span>
+        </button>
+
+        <button
+          type="button"
+          onClick={async () => {
+            const json = await exportFullBackupJson();
+            const blob = new Blob([json], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `doctor-serial-rx-backup-${new Date().toISOString().slice(0, 10)}.json`;
+            a.click();
+            URL.revokeObjectURL(url);
+          }}
+          title="Download Full JSON Backup"
+          className="hidden xl:flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 text-xs font-semibold transition-colors cursor-pointer"
+        >
+          <span className="material-symbols-outlined text-[16px]">cloud_download</span>
+          <span>Backup</span>
+        </button>
+        <label
+          title="Restore Full JSON Backup"
+          className="hidden xl:flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 text-xs font-semibold transition-colors cursor-pointer"
+        >
+          <span className="material-symbols-outlined text-[16px]">upload_file</span>
+          <span>Restore</span>
+          <input
+            type="file"
+            accept=".json,application/json"
+            className="hidden"
+            onChange={async (e) => {
+              const f = e.target.files?.[0];
+              if (f) {
+                await restoreFullBackupJson(await f.text());
+              }
+              e.target.value = '';
+            }}
+          />
+        </label>
+
         {/* Mehedi IT Solution Technical Partner Attribution */}
         <div className="hidden 2xl:flex flex-col text-right pr-2 border-r border-purple-200">
           <span className="text-[10px] text-on-surface-variant font-medium">Technical Partner:</span>

@@ -1,6 +1,8 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider } from './utils/auth';
+import { initializeLocalDatabase } from './db/localDb';
+import { rebuildSearchIndexes } from './db/searchIndex';
 import { ProtectedRoute } from './components/ProtectedRoute';
 import { PrescriptionBuilder } from './pages/PrescriptionBuilder';
 import { CompounderDesk } from './pages/CompounderDesk';
@@ -10,6 +12,10 @@ import { PrintCalibrator } from './pages/PrintCalibrator';
 import { Login } from './pages/Login';
 
 export const App: React.FC = () => {
+  useEffect(() => {
+    void initializeLocalDatabase().then(() => rebuildSearchIndexes());
+  }, []);
+
   return (
     <AuthProvider>
       <Routes>
