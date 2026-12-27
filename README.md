@@ -120,10 +120,30 @@ npm run build
 # 3. Deploy to Cloudflare Workers
 npx wrangler deploy
 ```
-
 ---
 
-## Engineering & Brand Credits
+<div align="center">
 
-- **Built & Maintained by:** **[Mehedi IT Solution](https://mehediit.com)** | Hotline: `01788326333`
-- **Lead Architect:** **[Md Mehedi Sheikh](https://github.com/mdmehedisheikh)**
+## Engineered by Mehedi IT Solution — Enterprise Cloud & Edge SaaS Studio
+
+[![Mehedi IT Solution](https://img.shields.io/badge/Mehedi%20IT%20Solution-Enterprise%20Engineering-7C3AED?style=for-the-badge)](https://mehediit.com)
+[![GitHub Portfolio](https://img.shields.io/badge/GitHub%20Portfolio-@mehedi--it-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mehedi-it)
+[![Lead Architect](https://img.shields.io/badge/Lead%20Architect-@mdmehedisheikh-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mdmehedisheikh)
+
+**Looking to deploy this solution for your organization or build a custom enterprise platform?**  
+We deliver production-grade Cloud SaaS, Next.js / React edge applications, and custom ERP/CRM systems tailored to your business workflow.
+
+[![Call Now](https://img.shields.io/badge/Call-%2B8801788326333-7C3AED?style=flat-square&logo=phone&logoColor=white)](tel:+8801788326333)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B8801788326333-6D28D9?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/8801788326333)
+[![Email Sales](https://img.shields.io/badge/Email-sales%40mehediit.com-7C3AED?style=flat-square&logo=gmail&logoColor=white)](mailto:sales@mehediit.com)
+[![Visit Website](https://img.shields.io/badge/Website-mehediit.com-5B21B6?style=flat-square&logo=google-chrome&logoColor=white)](https://mehediit.com)
+
+| Direct Contact Channel | Details |
+| :--- | :--- |
+| **Call / Hotline** | [`+8801788326333`](tel:+8801788326333) |
+| **WhatsApp** | [`+8801788326333`](https://wa.me/8801788326333) |
+| **Sales & Business Email** | [`sales@mehediit.com`](mailto:sales@mehediit.com) |
+| **Official Website** | [`https://mehediit.com`](https://mehediit.com) |
+| **GitHub Portfolio** | [`github.com/mehedi-it`](https://github.com/mehedi-it) · Lead Architect: [`@mdmehedisheikh`](https://github.com/mdmehedisheikh) |
+
+</div>
